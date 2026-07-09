@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<template id="__bundler_thumbnail">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#080616"/><text x="100" y="112" font-family="Arial" font-size="34" font-weight="900" fill="#2F2FE4" text-anchor="middle">CB</text></svg>
+</template>
+<x-dc>
+<helmet>
+  <style>
+    @font-face {
+      font-family: "Thunderbold";
+      src: url("Thunderbold.otf") format("opentype");
+      font-weight: 400 900;
+      font-display: swap;
+    }
+    body { margin: 0; background: #080616; }
+    ::selection { background: #2F2FE4; color: #EDEDED; }
+  </style>
+</helmet>
+
+<div style="width:100%; background:#080616; font-family:'Helvetica Neue', Arial, sans-serif; overflow-x:hidden;">
+
+  <!-- HERO -->
+  <section data-screen-label="Hero" style="position:relative; width:100%; height:100vh; min-height:600px; overflow:hidden;">
+    <img src="comeback-hero-web.jpg" alt="COMEBACK logo" style="width:100%; height:100%; object-fit:cover; display:block;" />
+    <div style="position:absolute; inset:0; background:linear-gradient(0deg, rgba(8,6,22,0.55) 0%, rgba(8,6,22,0) 30%, rgba(8,6,22,0) 70%, rgba(8,6,22,0.35) 100%);"></div>
+    <div style="position:absolute; left:0; right:0; bottom:80px; display:flex; align-items:center; justify-content:center; gap:18px;">
+      <div style="height:1px; width:60px; background:#2F2FE4;"></div>
+      <div style="color:#2F2FE4; font-family:'Thunderbold', sans-serif; font-size:20px; letter-spacing:2px; text-transform:uppercase;">{{ heroTagline }}</div>
+      <div style="height:1px; width:60px; background:#2F2FE4;"></div>
+    </div>
+    <div style="position:absolute; bottom:32px; left:0; right:0; display:flex; justify-content:center;">
+      <div style="color:#8a8aa8; font-size:12px; letter-spacing:3px; text-transform:uppercase;">Scroll</div>
+    </div>
+  </section>
+
+  <!-- BRAND STORY -->
+  <section data-screen-label="Brand Story" style="width:100%; background:#2F2FE4; padding:140px 40px; box-sizing:border-box; display:flex; justify-content:center;">
+    <div style="max-width:1040px; text-align:center;">
+      <p style="color:#EDEDED; font-family:'Thunderbold', sans-serif; font-size:clamp(22px, 3vw, 34px); line-height:1.5; margin:0 0 28px 0;">COMEBACK isn't just an energy drink — it's a statement.</p>
+      <p style="color:#EDEDED; font-size:20px; line-height:1.7; margin:0 0 28px 0; font-weight:500;">When the alarm goes off before sunrise and your body says no. When the grind has been going for weeks and the finish line still feels miles away. When everyone around you has clocked out — and you're still there.</p>
+      <p style="color:#EDEDED; font-family:'Thunderbold', sans-serif; font-size:clamp(20px, 2.6vw, 28px); margin:0 0 8px 0;">That's not weakness. That's your moment.</p>
+      <p style="color:#080616; font-family:'Thunderbold', sans-serif; font-size:clamp(24px, 3.2vw, 36px); letter-spacing:1px; margin:0 0 28px 0;">IM BACK. IM BACK. IM BACK.</p>
+      <p style="color:#EDEDED; font-size:20px; line-height:1.7; margin:0 0 28px 0; font-weight:500;">COMEBACK is built for the ones who refuse to fold. Every can is a reminder that exhaustion isn't the end of the story — it's just the part before the comeback.</p>
+      <p style="color:#EDEDED; font-family:'Thunderbold', sans-serif; font-size:clamp(20px, 2.6vw, 28px); margin:0;">So crack it open. Feel it hit. And get back to what matters.</p>
+    </div>
+  </section>
+
+  <!-- LOGO PRESENTATION -->
+  <section data-screen-label="Logo" style="width:100%; background:#080616; padding:120px 40px; box-sizing:border-box;">
+    <div style="text-align:center; margin-bottom:70px;">
+      <div style="color:#2F2FE4; font-family:'Thunderbold', sans-serif; font-size:16px; letter-spacing:4px; text-transform:uppercase;">01 — Logo</div>
+    </div>
+    <div style="max-width:1200px; margin:0 auto 90px auto;">
+      <img src="comeback-3logos-web.png" alt="COMEBACK logo on brand colors" style="width:100%; height:auto; display:block; border-radius:4px;" />
+    </div>
+    <div style="max-width:640px; margin:0 auto;">
+      <img src="comeback-logo-badge-web.png" alt="COMEBACK badge lockup" style="width:100%; height:auto; display:block; border-radius:4px;" />
+    </div>
+  </section>
+
+  <!-- COLOR PALETTE -->
+  <section data-screen-label="Color Palette" style="width:100%; background:#EDEDED; padding:120px 40px; box-sizing:border-box;">
+    <div style="text-align:center; margin-bottom:70px;">
+      <div style="color:#2F2FE4; font-family:'Thunderbold', sans-serif; font-size:16px; letter-spacing:4px; text-transform:uppercase;">02 — Color</div>
+    </div>
+    <div style="max-width:1280px; margin:0 auto; display:flex; flex-wrap:wrap; gap:0;">
+      <div style="flex:1 1 220px; height:280px; background:#EDEDED; border:1px solid #d8d8d8; box-sizing:border-box; display:flex; align-items:flex-end; padding:20px;">
+        <span style="font-family:'Thunderbold', sans-serif; color:#080616; font-size:18px;">#EDEDED</span>
+      </div>
+      <div style="flex:1 1 220px; height:280px; background:#2F2FE4; box-sizing:border-box; display:flex; align-items:flex-end; padding:20px;">
+        <span style="font-family:'Thunderbold', sans-serif; color:#EDEDED; font-size:18px;">#2F2FE4</span>
+      </div>
+      <div style="flex:1 1 220px; height:280px; background:#162E93; box-sizing:border-box; display:flex; align-items:flex-end; padding:20px;">
+        <span style="font-family:'Thunderbold', sans-serif; color:#EDEDED; font-size:18px;">#162E93</span>
+      </div>
+      <div style="flex:1 1 220px; height:280px; background:#1A1953; box-sizing:border-box; display:flex; align-items:flex-end; padding:20px;">
+        <span style="font-family:'Thunderbold', sans-serif; color:#EDEDED; font-size:18px;">#1A1953</span>
+      </div>
+      <div style="flex:1 1 220px; height:280px; background:#080616; box-sizing:border-box; display:flex; align-items:flex-end; padding:20px;">
+        <span style="font-family:'Thunderbold', sans-serif; color:#EDEDED; font-size:18px;">#080616</span>
+      </div>
+    </div>
+    <div style="max-width:1280px; margin:24px auto 0 auto; display:flex; flex-wrap:wrap; gap:0; text-align:center;">
+      <div style="flex:1 1 220px; color:#666; font-size:13px; letter-spacing:1px; text-transform:uppercase;">Off-White</div>
+      <div style="flex:1 1 220px; color:#666; font-size:13px; letter-spacing:1px; text-transform:uppercase;">Electric Blue</div>
+      <div style="flex:1 1 220px; color:#666; font-size:13px; letter-spacing:1px; text-transform:uppercase;">Royal Blue</div>
+      <div style="flex:1 1 220px; color:#666; font-size:13px; letter-spacing:1px; text-transform:uppercase;">Deep Navy</div>
+      <div style="flex:1 1 220px; color:#666; font-size:13px; letter-spacing:1px; text-transform:uppercase;">Void Black</div>
+    </div>
+  </section>
+
+  <!-- TYPOGRAPHY -->
+  <section data-screen-label="Typography" style="width:100%; background:#080616; padding:120px 40px; box-sizing:border-box;">
+    <div style="text-align:center; margin-bottom:70px;">
+      <div style="color:#2F2FE4; font-family:'Thunderbold', sans-serif; font-size:16px; letter-spacing:4px; text-transform:uppercase;">03 — Type</div>
+    </div>
+    <div style="max-width:1200px; margin:0 auto; text-align:center;">
+      <div style="font-family:'Thunderbold', sans-serif; color:#EDEDED; font-size:clamp(60px, 12vw, 180px); line-height:1; letter-spacing:1px;">Aa</div>
+      <div style="color:#5b5b7a; font-size:14px; letter-spacing:3px; text-transform:uppercase; margin-top:12px;">Thunderbold — Display</div>
+      <div style="height:1px; background:#22224a; margin:70px auto; max-width:900px;"></div>
+      <div style="font-family:'Thunderbold', sans-serif; color:#2F2FE4; font-size:clamp(28px, 5vw, 64px); letter-spacing:1px; line-height:1.3;">ABCDEFGHIJKLM<br/>NOPQRSTUVWXYZ</div>
+      <div style="height:1px; background:#22224a; margin:70px auto; max-width:900px;"></div>
+      <div style="font-family:'Thunderbold', sans-serif; color:#EDEDED; font-size:clamp(36px, 6vw, 90px); letter-spacing:1px;">IM BACK!</div>
+      <div style="color:#5b5b7a; font-size:14px; letter-spacing:3px; text-transform:uppercase; margin-top:12px;">Used for headlines, can copy &amp; campaign lockups</div>
+    </div>
+  </section>
+
+  <!-- FLAVORS INTRO -->
+  <section data-screen-label="Flavors" style="width:100%; background:#EDEDED; padding:100px 40px 60px 40px; box-sizing:border-box; text-align:center;">
+    <div style="color:#2F2FE4; font-family:'Thunderbold', sans-serif; font-size:16px; letter-spacing:4px; text-transform:uppercase; margin-bottom:24px;">04 — The Lineup</div>
+    <div style="font-family:'Thunderbold', sans-serif; color:#080616; font-size:clamp(32px, 5vw, 56px);">Four flavors. One energy.</div>
+    <div style="max-width:1100px; margin:60px auto 0 auto;">
+      <img src="cans-flatlay-web.jpg" alt="COMEBACK four flavors" style="width:100%; height:auto; display:block; border-radius:4px;" />
+    </div>
+  </section>
+
+  <!-- FLAVOR: ORIGINAL -->
+  <section data-screen-label="Flavor — Original" style="position:relative; width:100%; height:100vh; min-height:600px; overflow:hidden;">
+    <img src="can-splash-web.jpg" alt="COMEBACK Original" style="width:100%; height:100%; object-fit:cover; display:block;" />
+    <div style="position:absolute; inset:0; background:linear-gradient(0deg, rgba(8,6,22,0.75) 0%, rgba(8,6,22,0) 45%);"></div>
+    <div style="position:absolute; left:60px; bottom:60px;">
+      <div style="color:#4f4fff; font-family:'Thunderbold', sans-serif; font-size:16px; letter-spacing:3px; text-transform:uppercase;">Flavor 01</div>
+      <div style="color:#EDEDED; font-family:'Thunderbold', sans-serif; font-size:clamp(48px, 8vw, 110px); line-height:1;">Original</div>
+    </div>
+  </section>
+
+  <!-- FLAVOR: LEMON -->
+  <section data-screen-label="Flavor — Lemon" style="position:relative; width:100%; height:100vh; min-height:600px; overflow:hidden;">
+    <img src="lemon-can-web.jpg" alt="COMEBACK Lemon" style="width:100%; height:100%; object-fit:cover; display:block;" />
+    <div style="position:absolute; inset:0; background:linear-gradient(0deg, rgba(8,6,22,0.75) 0%, rgba(8,6,22,0) 45%);"></div>
+    <div style="position:absolute; left:60px; bottom:60px;">
+      <div style="color:#f6e94d; font-family:'Thunderbold', sans-serif; font-size:16px; letter-spacing:3px; text-transform:uppercase;">Flavor 02</div>
+      <div style="color:#EDEDED; font-family:'Thunderbold', sans-serif; font-size:clamp(48px, 8vw, 110px); line-height:1;">Lemon</div>
+    </div>
+  </section>
+
+  <!-- FLAVOR: WATERMELON -->
+  <section data-screen-label="Flavor — Watermelon" style="position:relative; width:100%; height:100vh; min-height:600px; overflow:hidden;">
+    <img src="boot-watermelon-web.jpg" alt="COMEBACK Watermelon" style="width:100%; height:100%; object-fit:cover; display:block;" />
+    <div style="position:absolute; inset:0; background:linear-gradient(0deg, rgba(8,6,22,0.75) 0%, rgba(8,6,22,0) 45%);"></div>
+    <div style="position:absolute; left:60px; bottom:60px;">
+      <div style="color:#ff5c5c; font-family:'Thunderbold', sans-serif; font-size:16px; letter-spacing:3px; text-transform:uppercase;">Flavor 03</div>
+      <div style="color:#EDEDED; font-family:'Thunderbold', sans-serif; font-size:clamp(48px, 8vw, 110px); line-height:1;">Watermelon</div>
+    </div>
+  </section>
+
+  <!-- FLAVOR: MANGO -->
+  <section data-screen-label="Flavor — Mango" style="position:relative; width:100%; height:100vh; min-height:600px; overflow:hidden;">
+    <img src="mango-web.jpg" alt="COMEBACK Mango" style="width:100%; height:100%; object-fit:cover; display:block;" />
+    <div style="position:absolute; inset:0; background:linear-gradient(0deg, rgba(8,6,22,0.75) 0%, rgba(8,6,22,0) 45%);"></div>
+    <div style="position:absolute; left:60px; bottom:60px;">
+      <div style="color:#ffb03c; font-family:'Thunderbold', sans-serif; font-size:16px; letter-spacing:3px; text-transform:uppercase;">Flavor 04</div>
+      <div style="color:#EDEDED; font-family:'Thunderbold', sans-serif; font-size:clamp(48px, 8vw, 110px); line-height:1;">Mango</div>
+    </div>
+  </section>
+
+  <!-- CAMPAIGN POSTER -->
+  <section data-screen-label="Campaign" style="position:relative; width:100%; height:100vh; min-height:600px; overflow:hidden;">
+    <img src="poster-brand-web.jpg" alt="COMEBACK campaign poster" style="width:100%; height:100%; object-fit:cover; display:block;" />
+    <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(8,6,22,0.5) 0%, rgba(8,6,22,0) 30%, rgba(8,6,22,0) 70%, rgba(8,6,22,0.6) 100%);"></div>
+    <div style="position:absolute; top:60px; left:60px;">
+      <div style="color:#2F2FE4; font-family:'Thunderbold', sans-serif; font-size:16px; letter-spacing:4px; text-transform:uppercase;">05 — Campaign</div>
+    </div>
+  </section>
+
+  <!-- RETAIL / ENVIRONMENT -->
+  <section data-screen-label="Retail" style="width:100%; background:#1A1953; padding:120px 40px; box-sizing:border-box;">
+    <div style="text-align:center; margin-bottom:70px;">
+      <div style="color:#7c8dff; font-family:'Thunderbold', sans-serif; font-size:16px; letter-spacing:4px; text-transform:uppercase;">06 — In The Wild</div>
+    </div>
+    <div style="max-width:1280px; margin:0 auto 40px auto;">
+      <img src="comeback-vending-web.jpg" alt="COMEBACK vending machines" style="width:100%; height:auto; display:block; border-radius:4px;" />
+    </div>
+    <div style="max-width:1280px; margin:0 auto;">
+      <img src="welcome-back-logo-door-web.jpg" alt="COMEBACK building signage" style="width:100%; height:auto; display:block; border-radius:4px;" />
+    </div>
+  </section>
+
+  <!-- DIGITAL -->
+  <sc-if value="{{ showDigitalSection }}" hint-placeholder-val="{{ true }}">
+    <section data-screen-label="Digital" style="width:100%; background:#080616; padding:120px 40px; box-sizing:border-box;">
+      <div style="text-align:center; margin-bottom:70px;">
+        <div style="color:#2F2FE4; font-family:'Thunderbold', sans-serif; font-size:16px; letter-spacing:4px; text-transform:uppercase;">07 — Digital</div>
+      </div>
+      <div style="max-width:1200px; margin:0 auto;">
+        <img src="comeback-can-card-swap-web.jpg" alt="COMEBACK app" style="width:100%; height:auto; display:block; border-radius:4px;" />
+      </div>
+    </section>
+  </sc-if>
+
+  <!-- EXTENSIONS -->
+  <section data-screen-label="Extensions" style="width:100%; background:#EDEDED; padding:120px 40px; box-sizing:border-box;">
+    <div style="text-align:center; margin-bottom:70px;">
+      <div style="color:#2F2FE4; font-family:'Thunderbold', sans-serif; font-size:16px; letter-spacing:4px; text-transform:uppercase;">08 — Extensions</div>
+    </div>
+    <div style="max-width:1200px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center;">
+      <img src="im-back-stamp.png" alt="COMEBACK stamp" style="width:100%; height:auto; display:block; border-radius:4px;" />
+      <img src="comeback-stickers.png" alt="COMEBACK stickers" style="width:100%; height:auto; display:block; border-radius:4px;" />
+    </div>
+  </section>
+
+  <!-- OVERHEAD BAND -->
+  <section data-screen-label="Texture" style="width:100%; height:50vh; min-height:320px; overflow:hidden;">
+    <img src="can-wall-web.jpg" alt="COMEBACK cans overhead" style="width:100%; height:100%; object-fit:cover; display:block;" />
+  </section>
+
+  <!-- THANK YOU -->
+  <section data-screen-label="Thank You" style="width:100%; background:#2F2FE4; padding:160px 40px; box-sizing:border-box; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;">
+    <div style="color:#EDEDED; font-family:'Thunderbold', sans-serif; font-size:clamp(50px, 9vw, 130px); letter-spacing:1px;">Thank You!</div>
+    <div style="color:#080616; font-family:'Thunderbold', sans-serif; font-size:20px; letter-spacing:2px; text-transform:uppercase; margin-top:24px;">COMEBACK — Energy Drink Brand Identity</div>
+  </section>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;heroTagline&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;ENERGY DRINK — BRAND IDENTITY&quot;, &quot;tsType&quot;: &quot;string&quot;}, &quot;showDigitalSection&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;}}"></script>
+</body>
+</html>
